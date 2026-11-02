@@ -74,10 +74,5 @@ export function constructMetadata({
         "max-snippet": -1,
       },
     },
-    icons: {
-      icon: "/favicon.ico",
-      shortcut: "/favicon.ico",
-      apple: "/favicon.ico",
-    },
   };
 }
