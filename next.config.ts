@@ -6,9 +6,10 @@ const nextConfig: NextConfig = {
       // The admin lives on its own subdomain (separate Vercel project).
       { source: "/admin", destination: "https://admin.infinityfabtech.com", permanent: false },
       { source: "/admin/:path*", destination: "https://admin.infinityfabtech.com", permanent: false },
-      // The old site served webmail at /mail. The mailboxes still live on the old hosting.
-      { source: "/mail", destination: "https://webmail.infinityfabtech.com", permanent: false },
-      { source: "/mail/:path*", destination: "https://webmail.infinityfabtech.com", permanent: false },
+      // The old site served RainLoop webmail (with Dropbox) at /mail. It still runs on the old
+      // hosting in public_html/mail, which mail.infinityfabtech.com serves.
+      { source: "/mail", destination: "https://mail.infinityfabtech.com/mail/", permanent: false },
+      { source: "/mail/:path*", destination: "https://mail.infinityfabtech.com/mail/:path*", permanent: false },
     ];
   },
 };
